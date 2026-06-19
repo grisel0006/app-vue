@@ -19,7 +19,6 @@ const listaProductos: Producto[] = [
 <hr>
 <ul style="list-style: none; padding: 0;">
 
-Programación robusta con TypeScript: estructuras de control con interfaces
 
 <li v-for="p in listaProductos" :key="p.id" style="margin-bottom: 10px;">
 <b>{{ p.nombre }}</b> - Precio: Bs. {{ p.precio }} | Stock: {{ p.stock }} pzas.
